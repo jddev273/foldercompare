@@ -78,10 +78,6 @@ If you want source merging, three-way diffs, plugins, archive comparison, editor
 - `packaging/winget/` records WinGet submission notes.
 - `packaging/scoop/` is updated on `main` after release hashes are available.
 
-## Support
-
-If FolderCompare saves you time, GitHub Sponsors support can be enabled for `jddev273` via `.github/FUNDING.yml`.
-
 ## License
 
 MIT
